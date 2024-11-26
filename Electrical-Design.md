@@ -15,13 +15,18 @@
 | Amphenol 68604-804HLF| 1 |$0.53|[DigiKey](https://www.digikey.com/en/products/detail/amphenol-cs-fci/68604-804HLF/11606373)|BS SR VT TH HDR 1*4|
 | JST ASPHSPH24K51 | 4 |$0.42|[DigiKey](https://www.digikey.com/en/products/detail/jst-sales-america-inc/ASPHSPH24K51/6009457)|Black 24 AWG Jumper Lead Socket to Socket Tin 2.00" (50.80mm)|
 | JST AGHGH28K51 | 5 |$0.39|[DigiKey](https://www.digikey.com/en/products/detail/jst-sales-america-inc/AGHGH28K51/6009448)|Black 28 AWG Jumper Lead Socket to Socket Tin 2.00" (50.80mm)|
-## Internal Harness:
-* HALO Breakout Board <> HALO MainBoard:
-  * I2C Cable:
-  * Power/HALO Cable:
-* HALO MainBoard <> SEN5x
-* HALO MainBoard <> BME280
-* HALO MainBoard <> SEN5x
 
+## Internal Harness
+
+### HALO Breakout Board <> HALO MainBoard
+- **I2C Cable:** Qwiic Cable - 50mm
+- **Power/HALO Cable:**
+
+### HALO MainBoard <> SEN5x
+
+### HALO MainBoard <> BME280
+- **I2C Cable**: Qwiic Cable - 50mm
+
+### HALO MainBoard <> SEN5x
 
                 
