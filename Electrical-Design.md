@@ -20,7 +20,11 @@
 ## Custom PCBs
 The Halo V1.0 requires 2x custom PCBs:
 1. Halo_Breakout: A breakout board for the connector on the back of the Lilygo T-Display Long
+
+![Halo_Breakout](https://github.com/yashmulgaonkar/halo/blob/main/assets/Halo_Breakout_V1.0.png)
+
 2. Halo_MainBoard: Main PCB for the Halo LEDs and to act as the I2C and power distribution hub
+![Halo_MainBoard](https://github.com/yashmulgaonkar/halo/blob/main/assets/Halo_MainBoard_V1.0_1.png)
 
 These can be ordered from a PCB fab house of your choosing. [JLCPCB](https://jlcpcb.com/) and [OSHPark ](https://oshpark.com/) are two options.
 
