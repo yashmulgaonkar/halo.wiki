@@ -16,11 +16,12 @@ The Halo AQI Monitor is a custom-built air quality monitoring device designed to
 The project requires two custom PCBs:
 - **Halo MainBoard**: Hosts the RGB LED Halo, power distribution, and sensor interfaces
 - **Halo Breakout**: Sits on the back of the display and breaks out the GPIO and power
-***Please note that the RGB LEDs on the MainBoard are extremely small and require advanced SMT soldering skills.***
 
 #### **How to Get the PCBs**
 - **Download the Gerber files**: Available in the project repository.
 - **Order from a PCB manufacturer**: Upload the Gerber files to a manufacturer of your choice (e.g., JLCPCB, OSHPark).
+
+***Please note that the RGB LEDs on the MainBoard are extremely small and require advanced SMT soldering skills.***
 
 ---
 
