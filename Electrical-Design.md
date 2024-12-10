@@ -4,7 +4,7 @@
 |------------------------------|--------------|--------------|----------|-----------------------------------------------------------------|-----------|
 | **Halo_Breakout_V1.0**       | 1            | Custom Build |          |                                                                 |           |
 | **Halo_V1.0**                | 1            | Custom Build |          |                                                                 |           |
-| **T-Display S3 Long (H721)** | 1            | $32.13       | LILYGO   | With Shell [H721]                                               |           |
+| **T-Display S3 Long (H721)** | 1            | $32.13       | [LILYGO   ](https://www.lilygo.cc/fh0em8)| With Shell [H721]                                               |           |
 | **SEN54-SDN-T**              | 1            | $19.02       | [Octopart](https://octopart.com/sen54-sdn-t-sensirion-125438959)  | Sensirion Humidity, Particulate Matter, Temperature, VOC Sensor |           |
 | **BME280**                   | 1            | $14.95       | [Octopart](https://octopart.com/2652-adafruit+industries-65638811)| Humidity, Pressure, Temperature Sensor Evaluation Board         |           |
 | **MiCS-4514<br>**            | 1            | $39.90       | [Octopart](https://octopart.com/sen0377-dfrobot-122717708)| MiCS-4514 Gas Sensor Gravity Evaluation Board                   |           |
@@ -17,8 +17,14 @@
 | **JST AGHGH28K51**           | 5            | $1.95        | [Octopart](https://octopart.com/aghgh28k51-jst-73790636)| Black 28 AWG Jumper Lead Socket to Socket Tin 2.00" (50.80mm)   |           |
 |                          | Total Cost   | $142.25      |          |                                                                 |           |
 
+## Custom PCBs
+The Halo V1.0 requires 2x custom PCBs:
+1. Halo_Breakout: A breakout board for the connector on the back of the Lilygo T-Display Long
+2. Halo_MainBoard: Main PCB for the Halo LEDs and to act as the I2C and power distribution hub
 
-## Internal Harness
+These can be ordered from a PCB fab house of your choosing. 
+
+## Internal Harnesses
 
 ### HALO Breakout Board <> HALO MainBoard
 - **I2C Cable:** Qwiic Cable - 50mm
