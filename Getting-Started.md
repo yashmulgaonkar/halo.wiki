@@ -27,7 +27,6 @@ The project requires two custom PCBs:
 
 ### **2. 3D-Printed Components**
 The Halo's housing and support structures are made using 3D-printed parts.
-For convenience, I have also uploaded these to [MakerWorld ](https://makerworld.com/en/models/868005#profileId-819423)and [Printables](https://www.printables.com/model/1104248-halo-the-air-quality-sensor-that-smells-trouble-be).
 
 #### **Required Parts**
 - **Main Shell**: Houses the PCBs and wiring
@@ -43,6 +42,8 @@ For convenience, I have also uploaded these to [MakerWorld ](https://makerworld.
   - Layer height: 0.2mm recommended
   - Infill: 20-30% (for durability)
   - Color: Any color of your choice. Make sure to select a translucent material for the light diffuser 
+
+For convenience, I have also uploaded these to [MakerWorld ](https://makerworld.com/en/models/868005#profileId-819423)and [Printables](https://www.printables.com/model/1104248-halo-the-air-quality-sensor-that-smells-trouble-be).
 
 ---
 
