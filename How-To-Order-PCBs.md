@@ -1,7 +1,7 @@
 All the PCB Gerber files and corresponding BOMs are included in the Electrical Hardware folder. You can order the PCBs from any fabrication house of your preference. I usually use JLCPCB, and if you opt to use them, here’s a guide to help you place your order. The process is quite similar across most other PCB fabrication services.
 
 ## Step 1: Create an Account on JLCPCB:
-1. Visit the [JLCPCB website](https://www.jlcpcb.com/).
+1. Visit the [JLCPCB website](https://jlcpcb.com/?from=yash).
 2. Sign up for a free account if you don’t already have one.
 3. Log in to access the ordering interface.
 
