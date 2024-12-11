@@ -26,7 +26,7 @@ The Halo V1.0 requires 2x custom PCBs:
 2. Halo_MainBoard: Main PCB for the Halo LEDs and to act as the I2C and power distribution hub
 ![Halo_MainBoard](https://github.com/yashmulgaonkar/halo/blob/main/assets/Halo_MainBoard_V1.0_1.png)
 
-These can be ordered from a PCB fab house of your choosing. [JLCPCB](https://jlcpcb.com/) and [OSHPark ](https://oshpark.com/) are two options.
+These can be ordered from a PCB fab house of your choosing. [JLCPCB](https://jlcpcb.com/?from=yash) and [OSHPark ](https://oshpark.com/) are two options.
 
 ## Internal Harnesses
 
