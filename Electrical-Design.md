@@ -16,7 +16,7 @@
 | **Amphenol 68604-804HLF**    | 1            | $0.53        | [Octopart](https://octopart.com/68604-804hlf-amphenol+communications+solutions-126518403)| 4POS 0.1" Pin Header (15.24mm)                                  |           |
 | **JST ASPHSPH24K51**         | 4            | $1.68        | [Octopart](https://octopart.com/asphsph24k51-jst-73790654)| Black 24 AWG Jumper Lead Socket to Socket Tin 2.00" (50.80mm)   |           |
 | **JST AGHGH28K51**           | 5            | $1.95        | [Octopart](https://octopart.com/aghgh28k51-jst-73790636)| Black 28 AWG Jumper Lead Socket to Socket Tin 2.00" (50.80mm)   |           |
-|                          | Total Cost   | $142.25      |          |                                                                 |           |
+|                          | Total Cost   | $142.55      |          |                                                                 |           |
 
 ## Custom PCBs
 The Halo V1.0 requires 2x custom PCBs:
