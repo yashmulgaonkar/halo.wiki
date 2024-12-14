@@ -54,10 +54,14 @@ Follow these instructions step-by-step to assemble your Halo AQI Monitor. Be pre
 - Remove the **two marked screws** from the T-Display assembly (the other two screws should remain intact).  
 - Secure the display to the base using **two M2x10mm button head screws**.
 
+![image](https://github.com/user-attachments/assets/2754d173-0216-4c9e-a7cd-2d848c209739)
+
 ---
 
 ### **8. Connect Cables to the Halo Breakout**
 - Attach a **50mm QWIIC cable** and a **7-pin JST-GH plug-plug cable** to the Halo Breakout PCB.
+
+![image](https://github.com/user-attachments/assets/aa7dd2a1-4a67-4cbd-ac14-27436eb412b7)
 
 ---
 
@@ -66,12 +70,16 @@ Follow these instructions step-by-step to assemble your Halo AQI Monitor. Be pre
 - Gently press it into place.  
   ⚠️ **Important**: Ensure the pins are perfectly aligned. Misalignment, even by one row, can cause irreversible damage upon powering up.
 
+![image](https://github.com/user-attachments/assets/781bbf15-2c0f-46a3-974a-1f5ab393940a)
+
 ---
 
 ### **10. Install the SEN54 Sensor**
 - Apply a small patch of **double-sided tape** to the back of the SEN54 sensor.  
 - Connect the **6-pin JST-GH plug-plug cable** to the SEN54.  
 - Position the SEN54 in the base, pushing it as far back as possible for proper clearance.
+
+![image](https://github.com/user-attachments/assets/8780abf0-cf9c-4be0-a9d6-e156eee98055)
 
 ---
 
@@ -81,6 +89,8 @@ Follow these instructions step-by-step to assemble your Halo AQI Monitor. Be pre
   - **6-pin JST-GH** from the Breakout board to **J2** on the MainBoard.
   - **QWIIC cable** from the Breakout board to **J3** on the MainBoard.
 - Secure the MainBoard to the base using **two M2x6mm button head screws**.
+
+![image](https://github.com/user-attachments/assets/1f81a42b-2f43-4119-b528-64c1f74cb525)
 
 ---
 
