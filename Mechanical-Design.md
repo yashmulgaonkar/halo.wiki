@@ -24,7 +24,7 @@
 | **M2.5 x 0.45mm, 5.6mm Installed Length Heat-Set Insert, Brass** | 4            | $0.99    |
 | **M2.5 x 0.45mm Thread, 6mm Long Button Head Screw**             | 4            | $0.46    |
 
-### Miscellaneous Parts
+### Miscellaneous Parts:
 
 | **Part**                    | **Notes**                                                                  | **Suggested** |
 |-----------------------------|----------------------------------------------------------------------------|---------------|
