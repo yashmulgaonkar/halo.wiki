@@ -11,6 +11,7 @@
 | **SCD41**                    | 1            | $29.49       | [Amazon](https://www.amazon.com/HiLetgo-Temperature-Humidity-Communication-Monitoring/dp/B0CDWXWCS5)| Carbon Dioxide Sensor                                           |           |
 | **Qwiic Cable (50mm)**       | 2            | $2.10        | [Octopart ](https://octopart.com/prt-17260-sparkfun-115856493)| 50mm QWIIC / STEMMA cable                                       |           |
 | **JST GHR-06V-S**            | 2            | $0.30        | [Octopart](https://octopart.com/ghr-06v-s-jst-279276)| 6POS JST-GH Receptacle                                          |           |
+| **JST GHR-07V-S**            | 2            | $0.30        | [Octopart](https://octopart.com/ghr-07v-s-jst-279277)| 7POS JST-GH Receptacle                                          |           |
 | **JST PHR-4**                | 2            | $0.20        | [Octopart](https://octopart.com/phr-4-jst-279167)| 4POS JST-PH Receptacle                                          |           |
 | **Amphenol 68604-804HLF**    | 1            | $0.53        | [Octopart](https://octopart.com/68604-804hlf-amphenol+communications+solutions-126518403)| 4POS 0.1" Pin Header (15.24mm)                                  |           |
 | **JST ASPHSPH24K51**         | 4            | $1.68        | [Octopart](https://octopart.com/asphsph24k51-jst-73790654)| Black 24 AWG Jumper Lead Socket to Socket Tin 2.00" (50.80mm)   |           |
