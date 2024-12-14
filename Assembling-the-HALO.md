@@ -1,5 +1,3 @@
-# Assembly Steps for the Halo AQI Monitor
-
 Follow these instructions step-by-step to assemble your Halo AQI Monitor. Be precise and careful to ensure proper functionality.
 
 ---
@@ -8,11 +6,15 @@ Follow these instructions step-by-step to assemble your Halo AQI Monitor. Be pre
 - Secure the **three side ventilation grills** to the main shell and the **top mesh** to the cap using superglue.  
 - Apply a moderate amount of superglue to avoid overflow that could damage the outer surface. Allow the glue to dry fully before proceeding.
 
+![image](https://github.com/user-attachments/assets/7180d93a-161d-40aa-b033-f193ad39d20f)
+
 ---
 
 ### **2. Install Thermal Inserts in the Shell**
 - Use a soldering iron set to a moderate temperature (~500°F) to install **six M2 thermal inserts** into the designated slots in the shell.  
 - Ensure the inserts are flush with the surface for a secure fit.
+
+![image](https://github.com/user-attachments/assets/bd61e1f2-a6fa-48be-9bad-5a092998b8c9)
 
 ---
 
@@ -20,21 +22,31 @@ Follow these instructions step-by-step to assemble your Halo AQI Monitor. Be pre
 - Align the components and assemble the shell, light diffuser, and cap using **six M2x20mm flat head screws**.  
 - Tighten the screws evenly to maintain proper alignment.
 
+![image](https://github.com/user-attachments/assets/c9c1f00a-6ac7-4346-a6bd-cb8045ba871f)
+
+
 ---
 
 ### **4. Install Thermal Inserts for the MiCS-4514 in the Base**
-- Install **four M2.5 thermal inserts** into the taller standoffs of the base designed for the MiCS-4514 sensor. Use the soldering iron for precision and ensure proper placement.
+- Install **four M2.5 thermal inserts** into the taller standoffs of the base designed for the MiCS-4514 sensor. Ensure proper placement.
+
+![image](https://github.com/user-attachments/assets/df04dcda-6373-4308-91ca-5ca60f05823d)
 
 ---
 
 ### **5. Install Thermal Inserts for the BME280 in the Base**
 - Insert **four M2 thermal inserts** into the shorter standoffs in the base, allocated for the BME280 sensor. Ensure they are flush and secure.
 
+![image](https://github.com/user-attachments/assets/facc11d6-9c98-4788-9554-60e7ced49e53)
+
 ---
 
 ### **6. Install Thermal Inserts in the Base Platform**
 - Place **six M2 thermal inserts** into the base platform and **two M2 inserts** on the top of the base.  
 - Use the soldering iron to install them securely.
+
+![image](https://github.com/user-attachments/assets/4348a281-6452-4421-a024-38b986746752)
+
 
 ---
 
