@@ -98,21 +98,23 @@ Follow these instructions step-by-step to assemble your Halo AQI Monitor. Be pre
 - Attach the **4-pin JST-PHR plug-plug cable** to the MiCS-4514 sensor.  
 - Connect a **50mm QWIIC cable** to the BME280 sensor.
 
----
-
-### **13. Install the MiCS-4514 Sensor**
-- Secure the MiCS-4514 to the base using **four M2.5x6mm button head screws**.
+![image](https://github.com/user-attachments/assets/a836a515-b4ab-4f63-bb8c-3088a6e05dd0)
 
 ---
 
-### **14. Install the BME280 Sensor**
+### **13. Install the MiCS-4514 and BME280 Sensors**
+- Secure the MiCS-4514 to the base using **four M2.5x6mm button head screws**.  
 - Attach the BME280 to the base with **four M2x6mm button head screws**.
 
+![image](https://github.com/user-attachments/assets/f4ad952c-cc2f-42b3-9669-23f68d0247fe)
+
 ---
 
-### **15. Assemble the Enclosure**
-- Slide the shell over the base carefully. It should fit snugly.  
+### **14. Assemble the Enclosure**
+- Slide the shell over the base carefully.  
 - Secure the shell to the base using **six M2x6mm flat head screws**.
+
+![image](https://github.com/user-attachments/assets/7a1fa597-54e9-4bf1-828a-9bfd8a347e30)
 
 ---
 
