@@ -1,3 +1,8 @@
+
+![warning-48](https://github.com/user-attachments/assets/2b5af454-b2fc-4179-8f90-90524629caef) This is not a replacement for NBIC, NFPA, or IFC certified gas safety monitoring.
+
+
+
 Welcome to the Halo AQI Monitor project! This guide will help you get started with building your own air quality monitor. It outlines the necessary components, tools, and steps required to bring the project to life.
 
 ## **Overview**
