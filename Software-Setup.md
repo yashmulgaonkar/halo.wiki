@@ -64,3 +64,18 @@ Once you see the below dialog, click Close.
 Wait for the new Halo firmware to be installed. This step will also take a few minutes to complete.
 
 ![image](https://github.com/user-attachments/assets/ec0ca489-f5ed-4a1b-9441-5e39eabbef46)
+
+- When the installation is complete, you will see a popup similar to this.
+
+![image](https://github.com/user-attachments/assets/d483a490-5dc1-43c6-8ba2-8a05ca8f8a14)
+
+### **9. Access the Halo in Home Assistant**
+- Navigate to "ESPHome" within the "Devices and Services" section of your HA instance.
+The Halo should now show up as a new device
+![image](https://github.com/user-attachments/assets/abb96748-660a-4142-9e68-193bca5ff3cb)
+
+You can now add the sensors to your dashboards and automate to your heart's content!
+
+The RGB Halo can also be accessed as an entity and can be controlled via the Automations tab in HA.
+
+![image](https://github.com/user-attachments/assets/f3d11a62-0a15-448a-8efd-8befdf0f5bfe)
