@@ -21,7 +21,7 @@ While the V1.1 PCB offers two LED configurations, soldering the outer ring of 50
 
 ### 5. Soldering Tips for Neopixel Jewel (less preferred option):
 - Solder individual pin headers on the MainBoard V1.1 from the bottom.
-![image](https://github.com/user-attachments/assets/d2034435-f185-43b8-8213-d5f3d1efe981)
+![image](https://github.com/user-attachments/assets/1c6f6eba-2605-4bd8-95e4-ca30d7ff3d56)
 
 - Solder the Jewel in place. and trim off the pin headers flush with the top surface of the LEDs.
 ![image](https://github.com/user-attachments/assets/4b354d04-aeac-4e9a-ab02-4e806dfe7d6d)
