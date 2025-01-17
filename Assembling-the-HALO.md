@@ -86,7 +86,7 @@ Follow these instructions step-by-step to assemble your Halo AQI Monitor. Be pre
 ### **11. Install the Halo MainBoard**
 - Connect the cables to the MainBoard as follows:
   - **7-pin JST-GH** from the Breakout board to **J3** on the MainBoard.
-  - **6-pin JST-GH** from the Breakout board to **J2** on the MainBoard.
+  - **6-pin JST-GH** from the SEN5x to **J2** on the MainBoard.
   - **QWIIC cable** from the Breakout board to **J1** on the MainBoard.
 - Secure the MainBoard to the base using **two M2x6mm button head screws**.
 
