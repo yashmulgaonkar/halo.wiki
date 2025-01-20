@@ -48,7 +48,7 @@ Once you see the below dialog, click Close.
 ---
 
 ### **6. Your Halo should now be ready to flash new firmware.**
-- Click Edit and copy-paste the contents of the [Halo-v1.yaml](https://github.com/yashmulgaonkar/halo/blob/main/V1/Firmware/ESPHome/Halo-v1.yaml) file and finally Click Install.
+- Click Edit and copy-paste the contents of the [Halo-v1.yaml](https://github.com/yashmulgaonkar/halo/blob/main/TFT_LCD/T-Display-Long/V1/Firmware/ESPHome/Halo-v1.yaml) file and finally Click Install.
 
 ![image](https://github.com/user-attachments/assets/9b652b3d-d873-4704-9342-2ca9c58a2e57)
 
