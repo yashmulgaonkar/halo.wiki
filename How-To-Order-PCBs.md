@@ -5,7 +5,7 @@ All the PCB Gerber files and corresponding BOMs are included in the Electrical H
 2. Sign up for a free account if you don’t already have one.
 3. Log in to access the ordering interface.
 
-## Step 2: Upload the Halo Gerber Files from this GitRepo: [[Halo PCB Files]](https://github.com/yashmulgaonkar/halo/tree/main/V1/Hardware/Electrical_Design)
+## Step 2: Upload the Halo Gerber Files from this GitRepo: [[Halo PCB Files]](https://github.com/yashmulgaonkar/halo/tree/main/TFT_LCD/T-Display-Long/V1/Hardware/Electrical_Design)
 1. On the JLCPCB homepage, drag and drop the Halo gerber file package to the "Add gerber file" container:
 
 <img width="176" alt="image" src="https://github.com/user-attachments/assets/b01ba7b2-d162-41b7-8398-f48ed86ce612">
