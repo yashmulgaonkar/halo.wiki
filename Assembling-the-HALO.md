@@ -120,4 +120,3 @@ Follow these instructions step-by-step to assemble your Halo AQI Monitor. Be pre
 
 ### **Final Step: Enjoy Your Completed Halo!**
 Your Halo AQI Monitor is now fully assembled and ready for use. Proceed to firmware setup and testing to start monitoring air quality!
-"""
