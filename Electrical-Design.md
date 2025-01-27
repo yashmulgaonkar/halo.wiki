@@ -29,6 +29,8 @@ The Halo V1.0 requires 2x custom PCBs:
 
 These can be ordered from a PCB fab house of your choosing. [JLCPCB](https://jlcpcb.com/?from=yash) and [OSHPark ](https://oshpark.com/) are two options.
 
+_**EBOMs for each PCB are in their respective directories.**_
+
 ## Internal Harnesses
 
 ### HALO Breakout Board <> HALO MainBoard
