@@ -1,5 +1,7 @@
 ## Introduction
 * [Getting Started](https://github.com/yashmulgaonkar/halo/wiki/Getting-Started)
+* [Features](https://github.com/yashmulgaonkar/halo/wiki/Features)
+* [Connect HALO to Home Assistant](https://github.com/yashmulgaonkar/halo/wiki/Connect-HALO-to-Home-Assistant)
 
 ## Hardware
 * [Electrical Design](https://github.com/yashmulgaonkar/halo/wiki/Electrical-Design)
