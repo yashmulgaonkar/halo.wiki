@@ -8,7 +8,7 @@ Fixes for common problems with the HALO LVGL firmware (new UI). For Home Assista
 
 **Why it happens:** USB installs of LVGL releases published before **2026.12.2.1** wrote the wrong flash setting into the bootloader. Some boards can't start with that setting, so the chip restarts over and over. Wi-Fi updates were not affected. The same loop also appears if the chip was erased and the install did not finish.
 
-**The fix:** install **2026.12.2.1 or later** over USB. All LVGL releases on GitHub, and the installer site, now have the corrected file. The trick is getting the board to accept a connection while it keeps restarting. Pick whichever option fits your HALO.
+**The fix:** install **2026.12.2.1 or later** over USB. All LVGL releases on GitHub, and the installer site, now have the corrected file. The web installer can't connect to a board that keeps restarting, so you first need to stop the loop. Pick whichever option fits your HALO.
 
 > 📷 **Image placeholder:** the installer's "Failed to initialize" message (`assets/screenshots/installer-failed.png`)
 
