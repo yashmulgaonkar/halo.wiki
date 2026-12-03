@@ -8,11 +8,20 @@ Fixes for common problems with the HALO LVGL firmware (new UI). For Home Assista
 
 **Why it happens:** USB installs of LVGL releases published before **2026.12.2.1** wrote the wrong flash setting into the bootloader. Some boards can't start with that setting, so the chip restarts over and over. Wi-Fi updates were not affected. The same loop also appears if the chip was erased and the install did not finish.
 
-**The fix:** install **2026.12.2.1 or later** over USB. All LVGL releases on GitHub, and the installer site, now have the corrected file. The web installer can't connect to a board that keeps restarting, so you first need to stop the loop. Pick whichever option fits your HALO.
+**The fix:** install **2026.12.2.1 or later** over USB. All LVGL releases on GitHub, and the installer site, now have the corrected file. The normal installer can't connect to a board that keeps restarting. Start with Option 1, which needs no buttons and no extra software.
 
 > 📷 **Image placeholder:** the installer's "Failed to initialize" message (`assets/screenshots/installer-failed.png`)
 
-### Option 1: you can reach the BOOT button
+### Option 1: Recover HALO (easiest, no buttons)
+
+1. Open [Recover HALO](https://yashmulgaonkar.github.io/halo/recover.html) in Chrome or Edge on a computer, with HALO plugged in.
+2. Click **Recover HALO** and pick HALO's port (it may be called *USB JTAG/serial debug unit*). The port comes and goes while HALO restarts, so if it isn't listed, wait a second.
+3. The page keeps trying until it catches HALO between restarts, then installs the latest firmware. Leave the cable in and the tab open until it says **Done**.
+4. Unplug and plug the cable back in.
+
+> 📷 **Image placeholder:** the Recover HALO page after a successful recovery (`assets/screenshots/recover-done.png`)
+
+### Option 2: you can reach the BOOT button
 
 1. Unplug the USB cable.
 2. Hold the **BOOT** button and plug the cable back in. Release BOOT after a second.
@@ -22,9 +31,9 @@ Fixes for common problems with the HALO LVGL firmware (new UI). For Home Assista
 
 You do not need the RST button. Plugging the cable in does the same thing.
 
-### Option 2: no buttons (HALO is in its enclosure)
+### Option 3: command line (if Option 1 doesn't work)
 
-Use **esptool**, Espressif's command-line flasher. It catches the chip between restarts on its own, so no buttons are needed.
+Use **esptool**, Espressif's command-line flasher. Like the Recover page, it catches the chip between restarts, so no buttons are needed.
 
 1. Install Python 3 if you don't have it, then install esptool:
    ```
@@ -65,7 +74,7 @@ Press `Ctrl+]` to exit. Lines starting with `rst:`, `invalid header` or `ets_loa
 - Use **Chrome or Edge** on a computer. Firefox and Safari can't talk to USB serial devices.
 - Use a **data** USB-C cable. Some cables only charge.
 - Close anything else that might be using the port, such as Arduino IDE, PlatformIO or another browser tab with the installer.
-- If HALO is in a boot loop, see [above](#halo-is-stuck-in-a-boot-loop-after-a-usb-install).
+- If HALO is in a boot loop, use [Recover HALO](https://yashmulgaonkar.github.io/halo/recover.html) or see [above](#halo-is-stuck-in-a-boot-loop-after-a-usb-install).
 
 ---
 
